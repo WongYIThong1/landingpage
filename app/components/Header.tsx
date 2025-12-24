@@ -1,11 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 
 export function Header() {
     const [isResourcesOpen, setIsResourcesOpen] = useState(false);
+    const [hasMounted, setHasMounted] = useState(false);
+
+    useEffect(() => {
+        setHasMounted(true);
+    }, []);
 
     return (
         <header className="fixed top-0 left-0 w-full z-50 bg-neutral-950/80 backdrop-blur-md">
@@ -19,13 +24,13 @@ export function Header() {
 
                 {/* Navigation */}
                 <nav className="hidden md:flex items-center gap-8">
-                    <Link href="#features" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
+                    <Link href="/#features" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
                         Feature
                     </Link>
-                    <Link href="#pricing" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
+                    <Link href="/#pricing" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
                         Pricing
                     </Link>
-                    <Link href="#showcase" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
+                    <Link href="/#showcase" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
                         Showcase
                     </Link>
 
@@ -42,23 +47,20 @@ export function Header() {
 
                         {/* Dropdown Menu */}
                         <div
-                            className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 w-48 transition-all duration-200 origin-top ${isResourcesOpen
+                            className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 w-48 transition-all duration-200 origin-top ${hasMounted && isResourcesOpen
                                 ? 'opacity-100 translate-y-0 visible'
                                 : 'opacity-0 -translate-y-2 invisible'
                                 }`}
                         >
                             <div className="bg-neutral-900 border border-white/10 rounded-xl shadow-xl overflow-hidden p-1">
-                                <Link href="/blog" className="flex flex-col px-4 py-2 hover:bg-white/5 rounded-lg group">
+                                <Link href="/blog" className="block px-4 py-2 hover:bg-white/5 rounded-lg group text-center">
                                     <span className="text-sm text-white group-hover:text-neutral-200 transition-colors">Blog</span>
-                                    <span className="text-xs text-neutral-500">Latest updates & stories</span>
                                 </Link>
-                                <Link href="/docs" className="flex flex-col px-4 py-2 hover:bg-white/5 rounded-lg group">
+                                <Link href="/docs" className="block px-4 py-2 hover:bg-white/5 rounded-lg group text-center">
                                     <span className="text-sm text-white group-hover:text-neutral-200 transition-colors">Docs</span>
-                                    <span className="text-xs text-neutral-500">API & integration guides</span>
                                 </Link>
-                                <Link href="/changelog" className="flex flex-col px-4 py-2 hover:bg-white/5 rounded-lg group">
+                                <Link href="/changelog" className="block px-4 py-2 hover:bg-white/5 rounded-lg group text-center">
                                     <span className="text-sm text-white group-hover:text-neutral-200 transition-colors">Changelog</span>
-                                    <span className="text-xs text-neutral-500">New features & fixes</span>
                                 </Link>
                             </div>
                         </div>

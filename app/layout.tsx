@@ -7,6 +7,9 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "SQLBots - Everything You Need",
   description: "The integrated platform designed to help high-performing teams build, ship, and scale products.",
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
