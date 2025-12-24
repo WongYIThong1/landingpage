@@ -1,0 +1,129 @@
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus - Everything You Need</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        neutral: {
+                            850: '#1f1f1f',
+                            900: '#171717',
+                            925: '#121212',
+                            950: '#0a0a0a',
+                        }
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #262626;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #404040;
+        }
+    </style>
+</head>
+<body class="bg-neutral-950 text-neutral-400 antialiased font-sans selection:bg-indigo-500/30 selection:text-indigo-200 overflow-x-hidden">
+
+```
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+        <h1 class="text-4xl md:text-6xl lg:text-7xl font-medium text-white tracking-tight mb-6 leading-[1.1] max-w-4xl mx-auto">
+            Everything you need.<br>
+            <span class="text-neutral-500">Nothing you don't.</span>
+        </h1>
+        <p class="text-base md:text-lg text-neutral-400 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+            The integrated platform designed to help high-performing teams build, ship, and scale products without the friction of fragmented tools.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20">
+            <button class="h-10 px-6 rounded-full bg-white text-black text-sm font-medium hover:bg-neutral-200 transition-all flex items-center gap-2 group">
+                Start Building
+                <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-500 group-hover:translate-x-0.5 transition-transform"></i>
+            </button>
+            <button class="h-10 px-6 rounded-full border border-white/10 text-neutral-300 text-sm font-medium hover:bg-white/5 transition-all flex items-center gap-2">
+                <i data-lucide="play-circle" class="w-4 h-4"></i>
+                Watch Demo
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Bento Grid Features -->
+<section class="py-24 bg-neutral-950 relative">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="mb-16">
+            <h2 class="text-3xl md:text-5xl font-medium text-white tracking-tight mb-4">Everything you need.<br><span class="text-neutral-500">Nothing you don't.</span></h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Large Card -->
+            <div class="group relative md:col-span-2 overflow-hidden rounded-2xl border border-white/10 bg-neutral-900/30 p-8 hover:bg-neutral-900/50 transition-colors">
+                <div class="absolute top-0 right-0 p-8 opacity-20 group-hover:opacity-40 transition-opacity">
+                    <i data-lucide="zap" class="w-24 h-24 text-white"></i>
+                </div>
+                <div class="relative z-10">
+                    <div class="w-10 h-10 rounded-lg bg-neutral-800 flex items-center justify-center border border-white/5 mb-4">
+                        <i data-lucide="cpu" class="w-5 h-5 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-medium text-white mb-2">Real-time Synchronization</h3>
+                    <p class="text-sm text-neutral-400 max-w-sm">Changes propagate instantly across all your connected devices and team members with our WebSocket engine.</p>
+                </div>
+            </div>
+
+            <!-- Tall Card -->
+            <div class="group relative md:row-span-2 overflow-hidden rounded-2xl border border-white/10 bg-neutral-900/30 p-8 hover:bg-neutral-900/50 transition-colors flex flex-col">
+                <div class="w-10 h-10 rounded-lg bg-neutral-800 flex items-center justify-center border border-white/5 mb-4">
+                    <i data-lucide="shield-check" class="w-5 h-5 text-white"></i>
+                </div>
+                <h3 class="text-xl font-medium text-white mb-2">Enterprise Security</h3>
+                <p class="text-sm text-neutral-400 mb-8">SOC2 compliant, end-to-end encryption, and role-based access control out of the box.</p>
+            </div>
+
+            <!-- Small Card 1 -->
+            <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-neutral-900/30 p-8 hover:bg-neutral-900/50 transition-colors">
+                <div class="w-10 h-10 rounded-lg bg-neutral-800 flex items-center justify-center border border-white/5 mb-4">
+                    <i data-lucide="bar-chart-2" class="w-5 h-5 text-white"></i>
+                </div>
+                <h3 class="text-xl font-medium text-white mb-2">Deep Analytics</h3>
+                <p class="text-sm text-neutral-400">Visualize data trends with one click.</p>
+            </div>
+
+            <!-- Small Card 2 -->
+            <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-neutral-900/30 p-8 hover:bg-neutral-900/50 transition-colors">
+                <div class="w-10 h-10 rounded-lg bg-neutral-800 flex items-center justify-center border border-white/5 mb-4">
+                    <i data-lucide="layers" class="w-5 h-5 text-white"></i>
+                </div>
+                <h3 class="text-xl font-medium text-white mb-2">Integrations</h3>
+                <p class="text-sm text-neutral-400">Connect with Slack, Jira, and GitHub.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    lucide.createIcons();
+</script>
+```
+
+</body>
+</html>
